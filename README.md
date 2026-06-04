@@ -2,7 +2,7 @@
 
 ## ☁️ About Me
 
-🎓 B.Tech Information Technology Student at SNS College of Technology
+🎓 B.E Computer Science Engineering Student at SNS College of Technology
 
 💻 Front-End Developer  
 ☁️ Aspiring Cloud Engineer  
